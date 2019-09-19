@@ -9,4 +9,6 @@ Welcome to the FinanceBot wiki!
 
 **Entities**:
  Identifies what things your bot is taking action on 
-Helps to enhance your intents
+ Helps to enhance your intents
+Entity Types 
+ Simple, Composite, List, Pattern.Any, Regex, Prebuilt
