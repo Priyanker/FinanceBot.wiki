@@ -16,3 +16,11 @@ Entity Types
 ML model score is not going to be 1 (100%) . It's going to be a very close guess which a computer always has a margin of error .
 LUIS is a NLP datamodel, So more examples you give it , the better it is at guessing.
 LUIS might not correct always , Some time we have to update manually called  "AI Care and Feeding"
+
+Endpoint: https://api.cognitive.microsoft.com/bing/v7.0/spellcheck
+
+Key 1: 004cc46f52234abea3b7ed76ea9325aa
+
+Key 2: cdf0ee515dad44a98ecf71b33a32cf0d
+
+&spellCheck=true&q=fundz
