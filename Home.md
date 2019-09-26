@@ -19,6 +19,8 @@ LUIS might not correct always , Some time we have to update manually called  "AI
 
 LUIS with Spellcheck
 https://docs.microsoft.com/en-us/azure/cognitive-services/luis/luis-tutorial-bing-spellcheck
+
+
 &spellCheck=true&bing-spell-check-subscription-key=004cc46f52234abea3b7ed76ea9325aa&q=
 Endpoint: https://api.cognitive.microsoft.com/bing/v7.0/spellcheck
 
